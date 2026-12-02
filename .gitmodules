@@ -1,0 +1,3 @@
+[submodule "LibraryManagementSystem"]
+	path = LibraryManagementSystem
+	url = https://github.com/mark0057/LibraryManagementSystem.git
